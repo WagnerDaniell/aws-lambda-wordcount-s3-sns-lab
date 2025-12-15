@@ -177,12 +177,6 @@ Corpo: The word count in the testlambda.txt file is 6.
 - [🔗 SNS Message Filtering](https://docs.aws.amazon.com/sns/latest/dg/sns-message-filtering.html)
 - [🔗 IAM Roles for Lambda](https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html)
 
-### **Próximos Passos**
-1. **Adicionar Monitoramento**: CloudWatch Metrics e Dashboards
-2. **Implementar Retry Logic**: DLQ para mensagens falhas
-3. **Adicionar Autenticação**: Cognito para uploads seguros
-4. **Escalar Processamento**: Processar múltiplos arquivos simultaneamente
-
 ---
 
 **Laboratório Concluído com Sucesso!** ✅  
